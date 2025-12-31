@@ -1,13 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <title>Toss app</title>
 </head>
+
 <body>
     <h1>Toss App</h1>
+    <div class="container">
+        <div class="stats">
+            <p id="heads-count">Head : 0</p>
+            <p id="tails-count">Tail : 0</p>
+        </div>
+        <div class="coin" id="coin">
+            <div class="heads">
+                <img src="./images/masjid coin.jpg" alt="Head img">
+            </div>
+            <div class="tails">
+                <img src="./images/chand coin.jpg" alt="Tail img">
+            </div>
+        </div>
+        <div class="buttons">
+            <button id="flip-btn">
+                Flip coin
+            </button>
+            <button id="reset-btn">
+                Reset
+            </button>
+
+        </div>
+    </div>
     <script src="./app.js"></script>
 </body>
+
 </html>
